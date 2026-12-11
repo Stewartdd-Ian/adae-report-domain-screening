@@ -1,6 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this code or these tables, please cite the archive and the article."
 title: "Report-domain composition and disproportionality screening: analysis code and derived tables"
+version: "1.0"
+repository-code: "https://github.com/Stewartdd-Ian/adae-report-domain-screening"
+abstract: "Analysis code and frozen derived tables for the manuscript 'How report-domain composition influences disproportionality screening in veterinary pharmacovigilance: an analysis of six antiparasitic ingredients'. Includes the screening pipeline, a synthetic fixture and test suite, the figure code, and a standalone verifier that re-derives every reported number from the frozen tables. Code: MIT. Derived tables: CC BY 4.0."
 authors:
   - family-names: Zu
     given-names: Xiaodong

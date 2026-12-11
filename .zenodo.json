@@ -1,0 +1,43 @@
+{
+  "title": "Report-domain composition and disproportionality screening: analysis code and derived tables",
+  "description": "<p>Analysis code and frozen derived tables for the manuscript <em>How report-domain composition influences disproportionality screening in veterinary pharmacovigilance: an analysis of six antiparasitic ingredients</em> (Zu, Wang, Zheng, Li, Xu, 2026).</p><p>The package contains the screening pipeline (ingredient and reaction matching, per-scope 2&times;2 tables, reporting odds ratios with 95% confidence intervals, and the computability / eligibility / positivity rules), the synthetic fixture and test suite used to validate the pipeline before it touched real records, the figure code, and a standalone verifier that re-derives every headline number from the frozen tables using the Python standard library only. Raw openFDA FAERS extracts are not redistributed, as they are publicly downloadable; only aggregate and pair-level derived tables are included, with no case identifiers.</p><p>Code is released under the MIT licence; the derived tables are released under CC BY 4.0.</p>",
+  "creators": [
+    {
+      "name": "Zu, Xiaodong"
+    },
+    {
+      "name": "Wang, Xin"
+    },
+    {
+      "name": "Zheng, Yongli"
+    },
+    {
+      "name": "Li, Dechao"
+    },
+    {
+      "name": "Xu, Fengxia"
+    }
+  ],
+  "keywords": [
+    "pharmacovigilance",
+    "disproportionality analysis",
+    "veterinary",
+    "openFDA",
+    "FAERS",
+    "reporting odds ratio",
+    "antiparasitic"
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "version": "1.0",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "How report-domain composition influences disproportionality screening in veterinary pharmacovigilance: an analysis of six antiparasitic ingredients",
+      "resource_type": "publication-article",
+      "scheme": "other"
+    }
+  ]
+}
