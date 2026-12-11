@@ -31,13 +31,5 @@
   "upload_type": "software",
   "access_right": "open",
   "version": "1.0",
-  "language": "eng",
-  "related_identifiers": [
-    {
-      "relation": "isSupplementTo",
-      "identifier": "How report-domain composition influences disproportionality screening in veterinary pharmacovigilance: an analysis of six antiparasitic ingredients",
-      "resource_type": "publication-article",
-      "scheme": "other"
-    }
-  ]
+  "language": "eng"
 }
