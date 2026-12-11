@@ -1,0 +1,31 @@
+﻿reaction_term,term_class,basis,confidence,source,reviewer_note,rule_version
+"Accidental exposure",Clinical,semantic,confirmed,analysis_A,意外暴露属暴露事件而非疗效缺失；亦非典型病理事件但归临床域更合理,09D-1.0
+"Anorexia",Clinical,semantic,confirmed,analysis_A,食欲丧失为临床体征,09D-1.0
+"Ataxia",Clinical,semantic,confirmed,analysis_A,共济失调为神经系统临床体征,09D-1.0
+"Death",Clinical,semantic,confirmed,analysis_A,死亡为临床结局,09D-1.0
+"Death by euthanasia",Clinical,semantic,confirmed,analysis_A,安乐死为临床结局；与 Death 分列因术语层面可区分,09D-1.0
+"Depression",Clinical,semantic,confirmed,analysis_A,精神状态抑制为临床体征,09D-1.0
+"Diarrhoea",Clinical,semantic,confirmed,analysis_A,胃肠道临床事件,09D-1.0
+"Elevated alanine aminotransferase (ALT)",Clinical,semantic,confirmed,analysis_A,肝功能实验室异常,09D-1.0
+"Emesis",Clinical,semantic,confirmed,analysis_A,呕吐临床事件；与 Vomiting 为不同术语故分列,09D-1.0
+"INEFFECTIVE, HEARTWORM LARVAE",LEE,regulatory,confirmed,analysis_A,明确表达对心虫幼虫无效；属疗效缺失,09D-1.0
+"Lack of efficacy (ectoparasite) - flea",LEE,regulatory,confirmed,analysis_A,GFI 188 定义的疗效缺失；外寄生虫-跳蚤,09D-1.0
+"Lack of efficacy (endoparasite) - heartworm",LEE,regulatory,confirmed,analysis_A,GFI 188 定义的疗效缺失；内寄生虫-心虫,09D-1.0
+"Lack of efficacy (endoparasite) - hookworm",LEE,regulatory,confirmed,analysis_A,GFI 188 定义的疗效缺失；内寄生虫-钩虫,09D-1.0
+"Lack of efficacy - NOS",LEE,regulatory,confirmed,analysis_A,GFI 188 定义的疗效缺失；未特指,09D-1.0
+"Lethargy (see also Central nervous system depression in 'Neurological')",Clinical,semantic,confirmed,analysis_A,嗜睡为临床体征；术语自带交叉引用说明,09D-1.0
+"Seizure NOS",Clinical,semantic,confirmed,analysis_A,惊厥为神经系统临床事件,09D-1.0
+"UNPALATABLE",Ambiguous,operational,confirmed,analysis_A,适口性属给药接受性问题；不属 GFI 188 疗效缺失定义亦非临床事件；08A 规则将其归 LEE 属操作性约定,09D-1.0
+"Vomiting",Clinical,semantic,confirmed,analysis_A,呕吐临床事件,09D-1.0
+"Lack of efficacy (ectoparasite) - tick",LEE,regulatory,provisional,manual,按 VeDDRA 命名规律推定存在；待 D0 术语普查确认,09D-1.0
+"Lack of efficacy (ectoparasite) - mite",LEE,regulatory,provisional,manual,按 VeDDRA 命名规律推定存在；待 D0 确认,09D-1.0
+"Lack of efficacy (ectoparasite) - lice",LEE,regulatory,provisional,manual,按 VeDDRA 命名规律推定存在；待 D0 确认,09D-1.0
+"Lack of efficacy (ectoparasite) - other",LEE,regulatory,provisional,manual,按 VeDDRA 命名规律推定存在；待 D0 确认,09D-1.0
+"Lack of efficacy (endoparasite) - roundworm",LEE,regulatory,provisional,manual,按 VeDDRA 命名规律推定存在；待 D0 确认,09D-1.0
+"Lack of efficacy (endoparasite) - tapeworm",LEE,regulatory,provisional,manual,按 VeDDRA 命名规律推定存在；待 D0 确认,09D-1.0
+"Lack of efficacy (endoparasite) - whipworm",LEE,regulatory,provisional,manual,按 VeDDRA 命名规律推定存在；待 D0 确认,09D-1.0
+"Lack of efficacy (endoparasite) - other",LEE,regulatory,provisional,manual,按 VeDDRA 命名规律推定存在；待 D0 确认,09D-1.0
+"Lack of efficacy - other",LEE,regulatory,provisional,manual,按 VeDDRA 命名规律推定存在；待 D0 确认,09D-1.0
+"Lack of expected efficacy",LEE,regulatory,provisional,manual,GFI 188 术语学名；ADAE 中可能以变体出现；待 D0 确认,09D-1.0
+"Therapeutic failure",LEE,semantic,provisional,manual,语义等同治疗无效；是否出现在 ADAE 待 D0 确认,09D-1.0
+"Treatment failure",LEE,semantic,provisional,manual,语义等同治疗无效；是否出现在 ADAE 待 D0 确认,09D-1.0

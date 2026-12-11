@@ -1,0 +1,5 @@
+# Only needed for the full pipeline and for redrawing the figures.
+# code/verify_reported_numbers.py uses the Python standard library alone.
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.8

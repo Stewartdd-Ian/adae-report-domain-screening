@@ -1,0 +1,71 @@
+﻿ingredient,reaction,sdr_changed,disposition_changed,POOLED_a,POOLED_SDR,POOLED_disp,STRICT_SAFETY_a,STRICT_SAFETY_SDR,STRICT_SAFETY_disp,BROAD_SAFETY_a,BROAD_SAFETY_SDR,BROAD_SAFETY_disp,DEFECT_SAFETY_a,DEFECT_SAFETY_SDR,DEFECT_SAFETY_disp,LOEE_EXCLUDED_a,LOEE_EXCLUDED_SDR,LOEE_EXCLUDED_disp
+imidacloprid,Accidental exposure,1,1,847,1,SDR_positive,835,0,eligible_negative,836,0,eligible_negative,11,0,eligible_negative,846,1,SDR_positive
+imidacloprid,Anorexia,1,1,1595,1,SDR_positive,1554,0,eligible_negative,1581,0,eligible_negative,13,1,SDR_positive,1568,1,SDR_positive
+imidacloprid,Ataxia,1,1,1266,1,SDR_positive,1255,1,SDR_positive,1261,1,SDR_positive,5,0,eligible_negative,1260,1,SDR_positive
+imidacloprid,Death by euthanasia,0,1,452,0,eligible_negative,433,0,eligible_negative,449,0,eligible_negative,2,0,computable_below_threshold,435,0,eligible_negative
+imidacloprid,Depression,0,1,777,0,eligible_negative,772,0,eligible_negative,776,0,eligible_negative,1,0,computable_below_threshold,773,0,eligible_negative
+imidacloprid,Elevated alanine aminotransferase (ALT),0,1,158,0,eligible_negative,150,0,eligible_negative,158,0,eligible_negative,0,0,not_computable,150,0,eligible_negative
+imidacloprid,"INEFFECTIVE, HEARTWORM LARVAE",0,1,789,0,eligible_negative,537,0,eligible_negative,659,0,eligible_negative,0,0,not_computable,537,0,eligible_negative
+imidacloprid,Lack of efficacy (endoparasite) - heartworm,1,1,975,0,eligible_negative,321,1,SDR_positive,492,1,SDR_positive,0,0,not_computable,322,1,SDR_positive
+imidacloprid,Lack of efficacy (endoparasite) - hookworm,0,1,435,0,eligible_negative,139,0,eligible_negative,254,0,eligible_negative,1,0,computable_below_threshold,142,0,eligible_negative
+imidacloprid,Lack of efficacy - NOS,0,1,219,0,eligible_negative,30,0,eligible_negative,107,0,eligible_negative,1,0,computable_below_threshold,47,0,eligible_negative
+imidacloprid,Lethargy (see also Central nervous system depression in 'Neurological'),1,1,2972,1,SDR_positive,2889,1,SDR_positive,2932,1,SDR_positive,32,0,eligible_negative,2926,1,SDR_positive
+milbemycin,"INEFFECTIVE, HEARTWORM LARVAE",1,1,22433,1,SDR_positive,13953,1,SDR_positive,14867,1,SDR_positive,52,0,eligible_negative,14116,1,SDR_positive
+milbemycin,Lack of efficacy (endoparasite) - heartworm,1,1,16761,1,SDR_positive,246,1,SDR_positive,5240,1,SDR_positive,5,0,eligible_negative,337,1,SDR_positive
+milbemycin,Lack of efficacy - NOS,1,1,13226,1,SDR_positive,936,0,eligible_negative,3984,1,SDR_positive,82,0,eligible_negative,1449,1,SDR_positive
+milbemycin,Seizure NOS,1,1,6123,0,eligible_negative,5859,0,eligible_negative,5983,0,eligible_negative,106,0,eligible_negative,5986,1,SDR_positive
+milbemycin,UNPALATABLE,1,1,14008,1,SDR_positive,185,0,eligible_negative,397,1,SDR_positive,1955,1,SDR_positive,13757,1,SDR_positive
+moxidectin,Accidental exposure,1,1,1394,0,eligible_negative,1360,0,eligible_negative,1361,0,eligible_negative,32,1,SDR_positive,1393,0,eligible_negative
+moxidectin,Ataxia,1,1,2924,1,SDR_positive,2905,1,SDR_positive,2915,1,SDR_positive,8,0,eligible_negative,2913,1,SDR_positive
+moxidectin,Depression,1,1,3045,0,eligible_negative,3035,0,eligible_negative,3043,0,eligible_negative,2,0,computable_below_threshold,3037,1,SDR_positive
+moxidectin,Elevated alanine aminotransferase (ALT),0,1,1374,0,eligible_negative,1326,0,eligible_negative,1369,0,eligible_negative,2,0,computable_below_threshold,1328,0,eligible_negative
+moxidectin,"INEFFECTIVE, HEARTWORM LARVAE",0,1,3199,0,eligible_negative,1505,0,eligible_negative,1942,0,eligible_negative,0,0,not_computable,1508,0,eligible_negative
+moxidectin,Lack of efficacy (ectoparasite) - flea,1,1,3613,0,eligible_negative,1842,1,SDR_positive,2356,1,SDR_positive,16,1,SDR_positive,1883,1,SDR_positive
+moxidectin,Lack of efficacy (endoparasite) - heartworm,1,1,11270,1,SDR_positive,372,1,SDR_positive,1708,1,SDR_positive,0,0,not_computable,381,1,SDR_positive
+moxidectin,Lack of efficacy (endoparasite) - hookworm,1,1,6048,1,SDR_positive,208,0,eligible_negative,756,0,eligible_negative,1,0,computable_below_threshold,210,0,eligible_negative
+moxidectin,Lack of efficacy - NOS,0,1,1399,0,eligible_negative,144,0,eligible_negative,405,0,eligible_negative,2,0,computable_below_threshold,149,0,eligible_negative
+moxidectin,Lethargy (see also Central nervous system depression in 'Neurological'),1,1,6520,1,SDR_positive,6416,1,SDR_positive,6472,1,SDR_positive,28,0,eligible_negative,6445,1,SDR_positive
+moxidectin,Seizure NOS,1,1,2501,0,eligible_negative,2446,1,SDR_positive,2488,1,SDR_positive,10,0,eligible_negative,2457,1,SDR_positive
+moxidectin,Vomiting,1,1,15763,0,eligible_negative,15408,1,SDR_positive,15605,1,SDR_positive,119,0,eligible_negative,15533,1,SDR_positive
+permethrin,Accidental exposure,0,1,4,0,eligible_negative,3,0,eligible_negative,3,0,eligible_negative,1,0,computable_below_threshold,4,0,eligible_negative
+permethrin,Anorexia,0,1,85,0,eligible_negative,80,0,eligible_negative,84,0,eligible_negative,0,0,not_computable,81,0,eligible_negative
+permethrin,Ataxia,1,1,64,1,SDR_positive,63,1,SDR_positive,64,0,eligible_negative,0,0,not_computable,63,1,SDR_positive
+permethrin,Death,1,1,65,0,eligible_negative,47,0,eligible_negative,54,0,eligible_negative,3,1,SDR_positive,50,0,eligible_negative
+permethrin,Death by euthanasia,0,1,51,0,eligible_negative,46,0,eligible_negative,50,0,eligible_negative,0,0,not_computable,46,0,eligible_negative
+permethrin,Depression,0,1,16,0,eligible_negative,16,0,eligible_negative,16,0,eligible_negative,0,0,not_computable,16,0,eligible_negative
+permethrin,Diarrhoea,1,1,135,0,eligible_negative,118,0,eligible_negative,134,0,eligible_negative,1,0,computable_below_threshold,119,1,SDR_positive
+permethrin,Elevated alanine aminotransferase (ALT),0,1,44,0,eligible_negative,40,0,eligible_negative,44,0,eligible_negative,0,0,not_computable,40,0,eligible_negative
+permethrin,Emesis,0,1,87,0,eligible_negative,83,0,eligible_negative,85,0,eligible_negative,0,0,not_computable,85,0,eligible_negative
+permethrin,"INEFFECTIVE, HEARTWORM LARVAE",0,1,24,0,eligible_negative,6,0,eligible_negative,11,0,eligible_negative,0,0,not_computable,6,0,eligible_negative
+permethrin,Lack of efficacy (ectoparasite) - flea,1,1,380,1,SDR_positive,55,1,SDR_positive,223,1,SDR_positive,0,0,not_computable,61,1,SDR_positive
+permethrin,Lack of efficacy (endoparasite) - heartworm,1,1,71,0,eligible_negative,4,1,SDR_positive,28,1,SDR_positive,0,0,not_computable,4,1,SDR_positive
+permethrin,Lack of efficacy (endoparasite) - hookworm,0,1,33,0,eligible_negative,4,0,eligible_negative,12,0,eligible_negative,0,0,not_computable,5,0,eligible_negative
+permethrin,Lack of efficacy - NOS,0,1,86,0,eligible_negative,11,0,eligible_negative,38,0,eligible_negative,0,0,not_computable,12,0,eligible_negative
+permethrin,Lethargy (see also Central nervous system depression in 'Neurological'),1,1,264,1,SDR_positive,250,1,SDR_positive,257,1,SDR_positive,2,0,computable_below_threshold,256,1,SDR_positive
+permethrin,Seizure NOS,1,1,97,1,SDR_positive,86,1,SDR_positive,95,1,SDR_positive,1,0,computable_below_threshold,88,1,SDR_positive
+permethrin,UNPALATABLE,0,1,10,0,eligible_negative,1,0,computable_below_threshold,4,0,eligible_negative,3,0,eligible_negative,7,0,eligible_negative
+praziquantel,Ataxia,1,1,2392,1,SDR_positive,2351,1,SDR_positive,2374,1,SDR_positive,17,0,eligible_negative,2368,1,SDR_positive
+praziquantel,"INEFFECTIVE, HEARTWORM LARVAE",0,1,2175,0,eligible_negative,473,0,eligible_negative,548,0,eligible_negative,2,0,computable_below_threshold,478,0,eligible_negative
+praziquantel,Lack of efficacy (ectoparasite) - flea,0,1,725,0,eligible_negative,35,0,eligible_negative,218,0,eligible_negative,0,0,not_computable,43,0,eligible_negative
+praziquantel,Lack of efficacy (endoparasite) - heartworm,1,1,8942,1,SDR_positive,151,1,SDR_positive,2212,1,SDR_positive,2,0,computable_below_threshold,200,1,SDR_positive
+praziquantel,Lack of efficacy (endoparasite) - hookworm,1,1,4263,1,SDR_positive,367,0,eligible_negative,1350,1,SDR_positive,3,0,eligible_negative,383,0,eligible_negative
+praziquantel,Lack of efficacy - NOS,0,1,1448,0,eligible_negative,28,0,eligible_negative,267,0,eligible_negative,1,0,computable_below_threshold,42,0,eligible_negative
+praziquantel,Lethargy (see also Central nervous system depression in 'Neurological'),1,1,5217,1,SDR_positive,4934,1,SDR_positive,5112,1,SDR_positive,72,0,eligible_negative,5010,1,SDR_positive
+praziquantel,UNPALATABLE,1,1,2354,1,SDR_positive,59,0,eligible_negative,86,0,eligible_negative,284,0,eligible_negative,2321,1,SDR_positive
+pyriproxyfen,Accidental exposure,0,1,10,0,eligible_negative,9,0,eligible_negative,9,0,eligible_negative,1,0,computable_below_threshold,10,0,eligible_negative
+pyriproxyfen,Anorexia,0,1,131,0,eligible_negative,127,0,eligible_negative,130,0,eligible_negative,0,0,not_computable,128,0,eligible_negative
+pyriproxyfen,Ataxia,1,1,84,0,eligible_negative,83,0,eligible_negative,83,0,eligible_negative,1,0,computable_below_threshold,84,1,SDR_positive
+pyriproxyfen,Death,0,1,64,0,eligible_negative,58,0,eligible_negative,63,0,eligible_negative,0,0,not_computable,59,0,eligible_negative
+pyriproxyfen,Death by euthanasia,0,1,67,0,eligible_negative,61,0,eligible_negative,66,0,eligible_negative,1,0,computable_below_threshold,62,0,eligible_negative
+pyriproxyfen,Depression,0,1,12,0,eligible_negative,11,0,eligible_negative,11,0,eligible_negative,0,0,not_computable,12,0,eligible_negative
+pyriproxyfen,Diarrhoea,0,1,188,0,eligible_negative,166,0,eligible_negative,188,0,eligible_negative,0,0,not_computable,166,0,eligible_negative
+pyriproxyfen,Elevated alanine aminotransferase (ALT),0,1,48,0,eligible_negative,46,0,eligible_negative,48,0,eligible_negative,0,0,not_computable,46,0,eligible_negative
+pyriproxyfen,Emesis,0,1,118,0,eligible_negative,113,0,eligible_negative,115,0,eligible_negative,2,0,computable_below_threshold,116,0,eligible_negative
+pyriproxyfen,"INEFFECTIVE, HEARTWORM LARVAE",0,1,24,0,eligible_negative,4,0,eligible_negative,9,0,eligible_negative,0,0,not_computable,4,0,eligible_negative
+pyriproxyfen,Lack of efficacy (ectoparasite) - flea,1,1,711,1,SDR_positive,167,1,SDR_positive,510,1,SDR_positive,2,0,computable_below_threshold,191,1,SDR_positive
+pyriproxyfen,Lack of efficacy (endoparasite) - heartworm,1,1,79,0,eligible_negative,4,1,SDR_positive,36,1,SDR_positive,0,0,not_computable,4,1,SDR_positive
+pyriproxyfen,Lack of efficacy (endoparasite) - hookworm,0,1,33,0,eligible_negative,1,0,computable_below_threshold,9,0,eligible_negative,0,0,not_computable,1,0,computable_below_threshold
+pyriproxyfen,Lack of efficacy - NOS,0,1,81,0,eligible_negative,8,0,eligible_negative,32,0,eligible_negative,0,0,not_computable,20,0,eligible_negative
+pyriproxyfen,Lethargy (see also Central nervous system depression in 'Neurological'),1,1,368,1,SDR_positive,354,1,SDR_positive,364,1,SDR_positive,2,0,computable_below_threshold,357,1,SDR_positive
+pyriproxyfen,Seizure NOS,1,1,136,1,SDR_positive,121,1,SDR_positive,135,1,SDR_positive,1,0,computable_below_threshold,122,1,SDR_positive
+pyriproxyfen,UNPALATABLE,0,1,20,0,eligible_negative,2,0,computable_below_threshold,7,0,eligible_negative,8,0,eligible_negative,15,0,eligible_negative

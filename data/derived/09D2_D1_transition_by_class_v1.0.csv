@@ -1,0 +1,13 @@
+﻿comparison,class,n_common,both_pos,both_neg,pos_to_neg,neg_to_pos,net
+A->B,LEE-coded,196,81,80,16,19,3
+A->B,residual non-LEE,6799,1526,5060,112,101,-11
+A->B,Ambiguous,5,0,4,0,1,1
+A->C,LEE-coded,196,62,85,35,14,-21
+A->C,residual non-LEE,6799,1491,5090,147,71,-76
+A->C,Ambiguous,5,0,5,0,0,0
+B->D,LEE-coded,272,90,144,34,4,-30
+B->D,residual non-LEE,7057,1530,5309,138,80,-58
+B->D,Ambiguous,7,1,6,0,0,0
+C->D,LEE-coded,294,102,183,2,7,5
+C->D,residual non-LEE,6833,1466,5163,99,105,6
+C->D,Ambiguous,5,0,4,0,1,1

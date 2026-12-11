@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or these tables, please cite the archive and the article."
+title: "Report-domain composition and disproportionality screening: analysis code and derived tables"
+authors:
+  - family-names: Zu
+    given-names: Xiaodong
+  - family-names: Wang
+    given-names: Xin
+  - family-names: Zheng
+    given-names: Yongli
+  - family-names: Li
+    given-names: Dechao
+  - family-names: Xu
+    given-names: Fengxia
+year: 2026
+license: MIT
+type: software
+keywords:
+  - pharmacovigilance
+  - disproportionality analysis
+  - veterinary
+  - openFDA
