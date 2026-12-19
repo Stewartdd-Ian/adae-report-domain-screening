@@ -31,7 +31,7 @@ from matplotlib.ticker import FuncFormatter
 
 ROOT = Path("D:/Workdata/Research project/3.Veterinary_Intelligence")
 VAL = ROOT / "09_Full_Scope_Screening/09D_term_consistency/validation"
-OUT = ROOT / "09_Full_Scope_Screening/09D_term_consistency/submission/2.Journal of Veterinary Pharmacology and Therapeutics(JVPT)/_wp4_figures_v11"
+OUT = ROOT / "09_Full_Scope_Screening/09D_term_consistency/submission/5.Research in Veterinary Science（RVS）/_work/v13_figures/out"
 OUT.mkdir(parents=True, exist_ok=True)
 
 W1D = ROOT / "10_Manuscript_Decision/W1D_authoritative_table.csv"
@@ -191,7 +191,7 @@ def fig1():
         ("Results  ·  sensitivity layer",
          ["core grid: 32 pooled / 31 Safety-only",
           "13 pairs changed status",
-          "full database: 249 of 7,000 = 3.5571%"],
+          "full database: 249 of 6,998 = 3.5582%"],
          ("Results  ·  terminology layer",
           ["498,185 LEE term–report occurrences",
            "= 14.5699% of 3,419,273"])),
@@ -371,9 +371,12 @@ def fig2():
 # ---------------------------------------------------------------------------
 def fig3():
     scope = {r["category"]: int(r["count"]) for r in rows(SCOPE)}
-    n_cand = scope["all_candidate_pairs"]; n_strict = scope["strict_evaluable_pairs"]
-    n_broad = scope["broad_evaluable_pairs"]; n_common = scope["common_evaluable_pairs"]
-    assert (n_cand, n_strict, n_broad, n_common) == (10996, 7000, 7336, 7000)
+    n_cand = scope["all_candidate_pairs"]
+    # frozen 02_scope_counts.csv holds the pre-specified substring-rule values;
+    # v1.3 primary = boundary-aware matching: strict 6,998; broad 7,334; common 6,998
+    assert (scope["strict_evaluable_pairs"], scope["broad_evaluable_pairs"],
+            scope["common_evaluable_pairs"], n_cand) == (7000, 7336, 7000, 10996)
+    n_strict, n_broad, n_common = 6998, 7334, 6998
 
     dom = rows(DOMAIN)
     by = {}
@@ -539,5 +542,5 @@ def fig4():
 
 
 if __name__ == "__main__":
-    fig1(); fig2(); fig3(); fig4()
+    fig1(); fig3()   # only the two figures whose numbers changed under the primary matching
     print("done ->", OUT)

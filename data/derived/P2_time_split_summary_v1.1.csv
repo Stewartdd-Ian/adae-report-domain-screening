@@ -1,0 +1,110 @@
+﻿section,group,item,n,denominator,pct,note
+Q1,all,core_flipped_pairs,13,13,100.0000,核心 108 中冻结状态为 flipped 的 13 对
+Q1,category,both_windows_flipped,1,13,7.6923,
+Q1,category,W1_only_flipped,1,13,7.6923,
+Q1,category,W2_only_flipped,2,13,15.3846,
+Q1,category,both_constant_same,0,13,0.0000,
+Q1,category,both_constant_direction_different,6,13,46.1538,
+Q1,category,window_undecidable,3,13,23.0769,
+Q2,ALL,stable_pairs,95,95,100.0000,四口径稳定核心对（P1c v1.1）；按证据层与类别分组，与正文 Table 6 一致
+Q2,Non-LEE: Direct ADR,class_total,26,95,27.3684,
+Q2,Non-LEE: Direct ADR,both_maintain_pooled,18,26,69.2308,
+Q2,Non-LEE: Direct ADR,at_least_one_window_changed,8,26,30.7692,
+Q2,Non-LEE: Direct ADR,window_undecidable,0,26,0.0000,
+Q2,Non-LEE: Direct ADR,detail:W1_changed_only,4,26,15.3846,
+Q2,Non-LEE: Direct ADR,detail:W2_changed_only,4,26,15.3846,
+Q2,Non-LEE: Direct ADR,detail:both_maintain,18,26,69.2308,
+Q2,Non-LEE: Partial/indirect,class_total,23,95,24.2105,
+Q2,Non-LEE: Partial/indirect,both_maintain_pooled,13,23,56.5217,
+Q2,Non-LEE: Partial/indirect,at_least_one_window_changed,9,23,39.1304,
+Q2,Non-LEE: Partial/indirect,window_undecidable,1,23,4.3478,
+Q2,Non-LEE: Partial/indirect,detail:W1_changed_only,3,23,13.0435,
+Q2,Non-LEE: Partial/indirect,detail:W2_changed_only,6,23,26.0870,
+Q2,Non-LEE: Partial/indirect,detail:both_maintain,13,23,56.5217,
+Q2,Non-LEE: Partial/indirect,detail:window_undecidable,1,23,4.3478,
+Q2,Non-LEE: Not identified,class_total,22,95,23.1579,
+Q2,Non-LEE: Not identified,both_maintain_pooled,13,22,59.0909,
+Q2,Non-LEE: Not identified,at_least_one_window_changed,5,22,22.7273,
+Q2,Non-LEE: Not identified,window_undecidable,4,22,18.1818,
+Q2,Non-LEE: Not identified,detail:W1_changed_only,1,22,4.5455,
+Q2,Non-LEE: Not identified,detail:W2_changed_only,4,22,18.1818,
+Q2,Non-LEE: Not identified,detail:both_maintain,13,22,59.0909,
+Q2,Non-LEE: Not identified,detail:window_undecidable,4,22,18.1818,
+Q2,Non-LEE: Outcome-context,class_total,1,95,1.0526,
+Q2,Non-LEE: Outcome-context,both_maintain_pooled,1,1,100.0000,
+Q2,Non-LEE: Outcome-context,at_least_one_window_changed,0,1,0.0000,
+Q2,Non-LEE: Outcome-context,window_undecidable,0,1,0.0000,
+Q2,Non-LEE: Outcome-context,detail:both_maintain,1,1,100.0000,
+Q2,Non-LEE subtotal,class_total,72,95,75.7895,
+Q2,Non-LEE subtotal,both_maintain_pooled,45,72,62.5000,
+Q2,Non-LEE subtotal,at_least_one_window_changed,22,72,30.5556,
+Q2,Non-LEE subtotal,window_undecidable,5,72,6.9444,
+Q2,Non-LEE subtotal,detail:W1_changed_only,8,72,11.1111,
+Q2,Non-LEE subtotal,detail:W2_changed_only,14,72,19.4444,
+Q2,Non-LEE subtotal,detail:both_maintain,45,72,62.5000,
+Q2,Non-LEE subtotal,detail:window_undecidable,5,72,6.9444,
+Q2,LEE: Externally concordant,class_total,7,95,7.3684,
+Q2,LEE: Externally concordant,both_maintain_pooled,3,7,42.8571,
+Q2,LEE: Externally concordant,at_least_one_window_changed,1,7,14.2857,
+Q2,LEE: Externally concordant,window_undecidable,3,7,42.8571,
+Q2,LEE: Externally concordant,detail:W2_changed_only,1,7,14.2857,
+Q2,LEE: Externally concordant,detail:both_maintain,3,7,42.8571,
+Q2,LEE: Externally concordant,detail:window_undecidable,3,7,42.8571,
+Q2,LEE: Not identified,class_total,16,95,16.8421,
+Q2,LEE: Not identified,both_maintain_pooled,3,16,18.7500,
+Q2,LEE: Not identified,at_least_one_window_changed,6,16,37.5000,
+Q2,LEE: Not identified,window_undecidable,7,16,43.7500,
+Q2,LEE: Not identified,detail:W1_changed_only,4,16,25.0000,
+Q2,LEE: Not identified,detail:W2_changed_only,2,16,12.5000,
+Q2,LEE: Not identified,detail:both_maintain,3,16,18.7500,
+Q2,LEE: Not identified,detail:window_undecidable,7,16,43.7500,
+Q2,LEE subtotal,class_total,23,95,24.2105,
+Q2,LEE subtotal,both_maintain_pooled,6,23,26.0870,
+Q2,LEE subtotal,at_least_one_window_changed,7,23,30.4348,
+Q2,LEE subtotal,window_undecidable,10,23,43.4783,
+Q2,LEE subtotal,detail:W1_changed_only,4,23,17.3913,
+Q2,LEE subtotal,detail:W2_changed_only,3,23,13.0435,
+Q2,LEE subtotal,detail:both_maintain,6,23,26.0870,
+Q2,LEE subtotal,detail:window_undecidable,10,23,43.4783,
+Q2,ALL,both_maintain_pooled,51,95,53.6842,
+Q2,ALL,at_least_one_window_changed,29,95,30.5263,
+Q2,ALL,window_undecidable,15,95,15.7895,
+Q3,meta,date_list_records,10,,,列表型日期取最早值；每条只入一窗
+Q3,meta,date_missing_records,83,,,无日期字段，两窗均不归入
+Q3,meta,records_total,1378854,,,W1+W2+无日期
+Q3,W1,window_records,563089,,,记录数（按最早日期规则）
+Q3,W1,N_scope_A,453043,,,Safety only 域报告数
+Q3,W1,N_scope_B,462170,,,Safety+Both 域报告数
+Q3,W1,n_observed_pairs,10996,,,重算值（主分析口径，边界匹配）
+Q3,W1,n_strict_evaluable_pairs,3683,,,重算值（主分析口径，边界匹配）
+Q3,W1,n_broad_evaluable_pairs,3728,,,重算值（主分析口径，边界匹配）
+Q3,W1,n_common,3683,,,重算值（主分析口径，边界匹配）
+Q3,W1,n_common_both_computable,3673,,,重算值（主分析口径，边界匹配）
+Q3,W1,BOTH_POSITIVE,1281,,,重算值（主分析口径，边界匹配）
+Q3,W1,BOTH_NEGATIVE,2350,,,重算值（主分析口径，边界匹配）
+Q3,W1,STRICT_ONLY_POSITIVE,31,,,重算值（主分析口径，边界匹配）
+Q3,W1,BROAD_ONLY_POSITIVE,21,,,重算值（主分析口径，边界匹配）
+Q3,W1,N_flip,52,,,重算值（主分析口径，边界匹配）
+Q3,W1,P_flip_pct,52,3683,1.4119,重算值；描述性，不做检验
+Q3,W2,window_records,815682,,,记录数（按最早日期规则）
+Q3,W2,N_scope_A,436575,,,Safety only 域报告数
+Q3,W2,N_scope_B,488832,,,Safety+Both 域报告数
+Q3,W2,n_observed_pairs,10996,,,重算值（主分析口径，边界匹配）
+Q3,W2,n_strict_evaluable_pairs,6097,,,重算值（主分析口径，边界匹配）
+Q3,W2,n_broad_evaluable_pairs,6486,,,重算值（主分析口径，边界匹配）
+Q3,W2,n_common,6097,,,重算值（主分析口径，边界匹配）
+Q3,W2,n_common_both_computable,6094,,,重算值（主分析口径，边界匹配）
+Q3,W2,BOTH_POSITIVE,994,,,重算值（主分析口径，边界匹配）
+Q3,W2,BOTH_NEGATIVE,4867,,,重算值（主分析口径，边界匹配）
+Q3,W2,STRICT_ONLY_POSITIVE,124,,,重算值（主分析口径，边界匹配）
+Q3,W2,BROAD_ONLY_POSITIVE,112,,,重算值（主分析口径，边界匹配）
+Q3,W2,N_flip,236,,,重算值（主分析口径，边界匹配）
+Q3,W2,P_flip_pct,236,6097,3.8708,重算值；描述性，不做检验
+Q3,pooled_primary,N_common,6998,,,主分析口径（修正匹配）共同集合；重算值
+Q3,pooled_primary,N_flip,249,6998,3.5582,重算值；描述性，不做检验
+Q3,pooled_substring_frozen,N_common,7000,,,"原字符串口径（冻结核对）：7,000 共同集合"
+Q3,pooled_substring_frozen,N_flip,249,7000,3.5571,原字符串口径（冻结核对）
+Q3,W1_substring_frozen,N_common,3683,,,原字符串口径（冻结核对）
+Q3,W1_substring_frozen,N_flip,52,3683,1.4119,原字符串口径（冻结核对）
+Q3,W2_substring_frozen,N_common,6099,,,原字符串口径（冻结核对）
+Q3,W2_substring_frozen,N_flip,235,6099,3.8531,原字符串口径（冻结核对）

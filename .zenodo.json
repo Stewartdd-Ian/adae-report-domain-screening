@@ -1,6 +1,6 @@
 {
   "title": "Report-domain composition and disproportionality screening: analysis code and derived tables",
-  "description": "<p>Analysis code and frozen derived tables for the manuscript <em>How report-domain composition influences disproportionality screening in veterinary pharmacovigilance: an analysis of six antiparasitic ingredients</em> (Zu, Wang, Zheng, Li, Xu, 2026).</p><p>The package contains the screening pipeline (ingredient and reaction matching, per-scope 2&times;2 tables, reporting odds ratios with 95% confidence intervals, and the computability / eligibility / positivity rules), the synthetic fixture and test suite used to validate the pipeline before it touched real records, the figure code, and a standalone verifier that re-derives every headline number from the frozen tables using the Python standard library only. Raw openFDA FAERS extracts are not redistributed, as they are publicly downloadable; only aggregate and pair-level derived tables are included, with no case identifiers.</p><p>Code is released under the MIT licence; the derived tables are released under CC BY 4.0.</p>",
+  "description": "<p>Analysis code and frozen derived tables for the manuscript <em>Report-domain composition, screening stability and label and literature evidence in veterinary pharmacovigilance: a case study of six antiparasitic ingredients</em> (Zu, Wang, Zheng, Li, Xu, 2026).</p><p>The package contains the screening pipeline (ingredient and reaction matching, per-scope 2&times;2 tables, reporting odds ratios with 95% confidence intervals, and the computability / eligibility / positivity rules), the synthetic fixture and test suite used to validate the pipeline before it touched real records, the figure code, and a standalone verifier that re-derives every headline number from the frozen tables using the Python standard library only. Raw openFDA FAERS extracts are not redistributed, as they are publicly downloadable; only aggregate and pair-level derived tables are included, with no case identifiers.</p><p>Version 1.1 (19 December 2026) makes word-boundary ingredient matching (retaining recorded spelling variants) the primary rule and keeps the pre-specified substring rule as a sensitivity analysis. Excluding two Safety reports naming other pyrethroids changed permethrin ingredient reports from 2,007 to 2,005; all pooled 108-pair core classifications and the evidence matrix are unchanged, scope D positives become 1,729 (from 1,728), and one core pair (S52, permethrin&ndash;elevated alanine aminotransferase) changes its second-window four-scope pattern from 0000 to 0010, giving 51 maintained / 29 changed / 15 undecidable of the 95 constant pooled pairs. The substring-rule tables are kept under data/derived_sensitivity_substring/ and in the v1.0 tag; details in docs/CORRECTION_v1.1_ingredient_matching.md.</p><p>Code is released under the MIT licence; the derived tables are released under CC BY 4.0.</p>",
   "creators": [
     {
       "name": "Zu, Xiaodong"
@@ -30,6 +30,6 @@
   "license": "MIT",
   "upload_type": "software",
   "access_right": "open",
-  "version": "1.0",
+  "version": "1.1",
   "language": "eng"
 }

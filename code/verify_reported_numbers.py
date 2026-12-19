@@ -2,7 +2,9 @@
 """verify_reported_numbers.py
 
 Re-derives the numbers printed in Tables 3-5 and in the Abstract from the frozen
-derived tables shipped in data/derived/. No raw openFDA files are needed.
+derived tables shipped in data/derived/ (version 1.1 primary analysis: word-boundary
+ingredient matching). No raw openFDA files are needed. The pre-specified substring-rule
+tables are kept under data/derived_sensitivity_substring/ for the sensitivity analysis.
 
 Run:  python verify_reported_numbers.py
 Exit code 0 = every identity holds.
@@ -36,14 +38,14 @@ C, D = scopes["SAFETY_PLUS_LOEE"], scopes["SAFETY_PLUS_LOEE_PLUS_BOTH"]
 check("composition scope A (Strict) positives", A, 1735)
 check("composition scope B (Broad) positives", B, 1793)
 check("composition scope C (Safety+LOEE) positives", C, 1669)
-check("composition scope D (Safety+LOEE+Both) positives", D, 1728)
+check("composition scope D (Safety+LOEE+Both) positives", D, 1729)
 
 # ---------------------------------------------------------------- 2. net changes
 totals = {"A-B": B - A, "A-C": C - A, "B-D": D - B, "C-D": D - C}
 check("A->B total change", totals["A-B"], 58)
 check("A->C total change", totals["A-C"], -66)
-check("B->D total change", totals["B-D"], -65)
-check("C->D total change", totals["C-D"], 59)
+check("B->D total change", totals["B-D"], -64)
+check("C->D total change", totals["C-D"], 60)
 
 # ---------------------------------------------------------------- 3. common-set transitions
 within, newly, common = {}, {}, {}
@@ -63,8 +65,8 @@ for r in rows("WP1C_transitions_common_evaluable.csv"):
 
 check("A->B within-set component", within["A-B"], -7)
 check("A->C within-set component", within["A-C"], -97)
-check("B->D within-set component", within["B-D"], -88)
-check("C->D within-set component", within["C-D"], 12)
+check("B->D within-set component", within["B-D"], -87)
+check("C->D within-set component", within["C-D"], 13)
 
 check("A->B newly eligible positives", newly["A-B"], 65)
 check("A->C newly eligible positives", newly["A-C"], 31)
